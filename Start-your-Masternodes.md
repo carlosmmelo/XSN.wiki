@@ -1,4 +1,4 @@
-If your remote server is not running, start your remote daemon:
+If your Masternode server is not running, start your remote daemon from your VPS:
 
 ```
 ~/.xsncore/xsnd
@@ -10,9 +10,9 @@ Confirm that remote server is on the correct block by issuing
 ```
 and comparing with the official explorer at https://explorer.xsn.org/chain/XSN (to be released).
 
-Verify that Masternodes actually started:
+### Verify that Masternodes actually started:
 
-Remote
+VPS
 
 ```
 ~/.xsncore/xsn-cli masternode status
