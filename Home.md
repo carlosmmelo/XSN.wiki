@@ -21,3 +21,5 @@ Please follow below steps in order:
 4. Start your Masternode (Start your engines!!!)
 
     * [Start your Masternodes](Start-your-Masternodes)
+
+# **DISCLAIMER**: I am not part of XSN team, this is my PERSONAL guide and you should use it at your Own Risk.
