@@ -4,6 +4,7 @@ In this guide I'm using a Hosted VPS as my Masternode Server and a Local wallet 
 
 ### **Usage**
 
+Please follow below steps in order:
 
 Install and Setup your VPS (Ubuntu)
 
