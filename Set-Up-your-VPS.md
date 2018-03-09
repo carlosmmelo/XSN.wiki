@@ -14,7 +14,14 @@
 
 ![Vultr server OS type](https://image.ibb.co/d0m1Q7/Screen_Shot_2018_03_09_at_1_10_22_AM.png "Vultr server OS type")
 
-4. Select a server size offering at least 2GB of ram for a single Masternode:
+4. Select a server size offering at least 1GB of ram for a single Masternode (2GB is recommended):
+
+Hardware | Minimum | Recommended
+--- | --- | ---
+CPU     | 1x 1 GHz   | 1x 2 GHz
+RAM     | 1 GB       | 2 GB
+Disk    | 8 GB       | 16 GB
+Network | 400 GB/mth | 1 TB/mth
 
 
 ![Vultr server size screen](https://image.ibb.co/dH3WQ7/Screen_Shot_2018_03_09_at_1_12_08_AM.png "Vultr server size screen")
