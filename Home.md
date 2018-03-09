@@ -1,4 +1,11 @@
-Welcome to my personal guide on How to Setup a Masternode with XSN! If you can't find the answer to your question here, please go to [XSN Discord](http://discord.gg/cyF5yCA)
+Welcome to my personal guide on How to Setup a Masternode with XSN! If you can't find the answer to your question here, please go to [XSN Discord](http://discord.gg/cyF5yCA).
+
+
+***
+
+### Also This guide would required for you to be a little bit familiar with Linux and command line. Otherwise I highly recommend you wait for the Official XSN Dev Guides.
+***
+
 
 In this guide I'm using a Hosted VPS as my Masternode Server and a Local wallet with the collateral on my local computer.
 
