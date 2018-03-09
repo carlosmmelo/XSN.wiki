@@ -52,10 +52,10 @@ externalip=XXX.XXX.XXX.XXX
 ```
 Replace the fields marked with XXXXXXX as follows:
 
-`rpcuser`: enter any string of numbers or letters, no special characters allowed (random values this will grant better security)
-`rpcpassword`: enter any string of numbers or letters, no special characters allowed (random values this will grant better security)
-`masternodeprivkey`: this is the private key you generated in the previous step
-`externalip`: this is the IP address of your VPS
+-`rpcuser`: enter any string of numbers or letters, no special characters allowed (random values this will grant better security)
+-`rpcpassword`: enter any string of numbers or letters, no special characters allowed (random values this will grant better security)
+-`masternodeprivkey`: this is the private key you generated in the previous step
+-`externalip`: this is the IP address of your VPS
 
 **NOTE:** Everytime you generate a new masternode private key (from your Local Wallet), you will need to update the remote xsn.conf files. Make sure the Daemon (`xsnd`) is not running when updating this file.
 
