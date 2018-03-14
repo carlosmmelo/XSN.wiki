@@ -9,7 +9,7 @@ ssh {username}@{server_ip_address}
 ```
 mkdir ~/.xsncore/
 ```
-### 3. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). AGAIN this guide is for Linux; as of this writing Mac version will be out in few days (but it should be the same steps).
+### 3. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). AGAIN this guide is for Linux.
 ```
 wget https://github.com/X9Developers/XSN/releases/download/v1.0.1/xsncore-1.0.1-linux64.tar.gz
 ```
