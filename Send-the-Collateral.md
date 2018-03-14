@@ -12,7 +12,7 @@ For security concerns, it is better to have your wallet on a computer other than
 mkdir ~/.xsncore/
 ```
 
-### 2. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). AGAIN this guide is for Linux; as of this writing Mac version will be out in few days (but it should be the same steps).
+### 2. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). Since both Linux and Mac are based on UNIX, you could apply these steps for both systems using any command-line app (please make sure to replace download URL for MAC version.
 ```
 wget https://github.com/X9Developers/XSN/releases/download/v1.0.1/xsncore-1.0.1-linux64.tar.gz
 ```
