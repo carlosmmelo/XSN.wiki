@@ -2,7 +2,7 @@
 
 I will assume that you are either using Linux or Mac, however if you are on windows, please download PuTTY and follow the same steps. (I am not going to cover where and how to use/configure putty; please google it).
 
-_You can copy and paste any of the following commands._
+_You can copy and paste any of the following commands on your terminal app._
 
 1. Connect to your server (password is the one from Vultr management screen):
 ```
