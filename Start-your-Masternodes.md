@@ -20,6 +20,8 @@ VPS
 
 Local Wallet:
 
+#### First Run your MN from yur local QT Wallet (UI) by going to the Masternode Tab > My Masternodes and click on `Start Missing` button to start not running MNs.
+
 In Debug Console type:
 ```
 masternode list-conf
