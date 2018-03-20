@@ -26,7 +26,7 @@ You will be prompted for a password. Enter and confirm using a new password (dif
 usermod -aG sudo {username}
 ```
 
-5. While still as root, we will update the system from the Ubuntu package repository. Once you enter the command, Press Y and Enter to install the packages.
+5. While still as root, we will update the system from the Ubuntu package repository. Once you enter the command, Press Y (as in YES) and Enter to install the packages.
 ```
 apt update
 apt upgrade
