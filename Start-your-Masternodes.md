@@ -22,17 +22,11 @@ Local Wallet:
 
 In Debug Console type:
 ```
-masternode status
+masternode list-conf
 ```
 
 You should see something like this:
-```
-{
-    "outpoint" : "<collateral_output>-<collateral_output_index>",
-    "service" : "<ipaddress>:<port>",
-    "pubkey" : "<15000 XSN address>",
-    "status" : "Masternode successfully started"
-}
-```
+
+![](https://ibb.co/nk1Nhx)
 
 Command output should have `"Masternode successfully started"` in its `status` field now. If it says "not capable" instead, you should check your config again.
