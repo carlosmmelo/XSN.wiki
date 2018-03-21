@@ -1,4 +1,4 @@
-## Since I'm using Vultr, I made this guide with [Vultr Hosting](https://www.vultr.com/), however you could use the VPS service of your preference. *** Also XSN Partner is [Evolution Host](https://evolution-host.com/) ***
+## Since I'm using Vultr, I made this guide with [Vultr Hosting](https://www.vultr.com/?ref=7361077), however you could use the VPS service of your preference. *** Also XSN Partner is [Evolution Host](https://evolution-host.com/) ***
 
 ### Installation
 
