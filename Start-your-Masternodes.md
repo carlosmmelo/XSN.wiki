@@ -8,7 +8,7 @@ Confirm that remote server is on the correct block by issuing
 ```
 ~/.xsncore/xsn-cli getinfo
 ```
-and comparing with the official explorer at https://explorer.xsn.org/chain/XSN (to be released).
+and comparing with the official explorer at https://xsnexplorer.io/ (to be released).
 
 ### Verify that Masternodes actually started:
 
