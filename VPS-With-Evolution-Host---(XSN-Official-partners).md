@@ -2,7 +2,7 @@
 
 ## Installation
 
-#### 1. Select VPS storage type from https://evolution-host.com/vps-hosting.php
+#### 1. Select VPS storage HDD type from https://evolution-host.com/vps-hosting.php
 ![Evolution VPS Type](https://cdn.discordapp.com/attachments/421607618239266816/422039689726263298/selectStorage.PNG)
 
 #### 2. Select VPS package (make sure with XSN Dev team whats the minimum reqs):
