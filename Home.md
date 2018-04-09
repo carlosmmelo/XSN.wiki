@@ -3,7 +3,7 @@ Welcome to my personal guide on How to Setup a Masternode with XSN! If you can't
 
 ***
 
-### Also This guide would required for you to be a little bit familiar with Linux and command line. Otherwise I highly recommend you wait for the Official XSN Dev Guides.
+### Also This guide would required for you to be a little bit familiar with Linux and command line.
 ***
 
 
