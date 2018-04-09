@@ -11,22 +11,22 @@ mkdir ~/.xsncore/
 ```
 ### 3. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). AGAIN this guide is for Linux.
 ```
-wget https://github.com/X9Developers/XSN/releases/download/v1.0.4/xsncore-1.0.4-linux64.tar.gz
+wget https://github.com/X9Developers/XSN/releases/download/v1.0.6/xsncore-1.0.6-linux64.tar.gz
 ```
 Please take a closer look at the URL, and replace with whatever the latest version it is today.
 
 ### 4. Extract the compressed archive you just downloaded above and copy the necessary files to the xsncore dir:
 ```
-tar xfvz xsncore-1.0.4-linux64.tar.gz
-cp xsncore-1.0.4/bin/xsnd ~/.xsncore/
-cp xsncore-1.0.4/bin/xsn-cli ~/.xsncore/
+tar xfvz xsncore-1.0.6-linux64.tar.gz
+cp xsncore-1.0.6/bin/xsnd ~/.xsncore/
+cp xsncore-1.0.6/bin/xsn-cli ~/.xsncore/
 chmod 777 ~/.xsncore/xsn*
 ```
 
 Clean up unneeded files:
 ```
-rm xsncore-1.0.4-linux64.tar.gz
-rm -r xsncore-1.0.4/
+rm xsncore-1.0.6-linux64.tar.gz
+rm -r xsncore-1.0.6/
 ```
 
 ### 5. Create/Modify the XSN Core configuration file using the following command. 
@@ -56,6 +56,4 @@ Replace the fields marked with XXXXXXX as follows:
 * `rpcpassword`: enter any string of numbers or letters, no special characters allowed (random values this will grant better security)
 * `masternodeprivkey`: this is the private key you generated in the previous step
 * `externalip`: this is the IP address of your VPS
-
-**NOTE:** Everytime you generate a new masternode private key (from your Local Wallet), you will need to update the remote xsn.conf files. Make sure the Daemon (`xsnd`) is not running when updating this file.
 
