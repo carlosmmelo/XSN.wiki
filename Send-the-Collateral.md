@@ -14,18 +14,18 @@ mkdir ~/.xsncore/
 
 ### 2. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). Since both Linux and Mac are based on UNIX, you could apply these steps for both systems using any command-line app (please make sure to replace download URL for MAC version.
 ```
-wget https://github.com/X9Developers/XSN/releases/download/v1.0.8/xsncore-1.0.8-linux64.tar.gz
+wget https://github.com/X9Developers/XSN/releases/download/v1.0.9/xsncore-1.0.9-linux64.tar.gz
 ```
 Please take a closer look at the URL, and replace with whatever the latest version it is today.
 
 ### 3. Extract the compressed archive you just downloaded above:
 ```
-tar xfvz xsncore-1.0.8-linux64.tar.gz
+tar xfvz xsncore-1.0.9-linux64.tar.gz
 ```
 
 ### 4. Open the XSN QT Wallet:
 ```
-./xsncore-1.0.8/bin/xsn-qt
+./xsncore-1.0.9/bin/xsn-qt
 ```
 ### 5. **WAIT** for the wallet to Sync with the network ( IT IS IMPORTANT THAT IT IS NOT OUT OF SYNC !!! )
 
