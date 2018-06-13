@@ -43,7 +43,7 @@ rpcallowip=127.0.0.1
 listen=1
 server=1
 daemon=1
-maxconnections=24
+maxconnections=264
 #----
 masternode=1
 masternodeprivkey=XXXXXXXXXXXXXXXXXXXXXXX
