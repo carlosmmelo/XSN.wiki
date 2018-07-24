@@ -11,22 +11,21 @@ mkdir ~/.xsncore/
 ```
 ### 3. Download the latest wallet version from [XSN Official Repo](https://github.com/X9Developers/XSN/releases). AGAIN this guide is for Linux.
 ```
-wget https://github.com/X9Developers/XSN/releases/download/v1.0.9/xsncore-1.0.9-linux64.tar.gz
+wget https://github.com/X9Developers/XSN/releases/download/v1.0.11/xsn-1.0.11-x86_64-linux-gnu-updated.tar.gz
 ```
 Please take a closer look at the URL, and replace with whatever the latest version it is today.
 
 ### 4. Extract the compressed archive you just downloaded above and copy the necessary files to the xsncore dir:
 ```
-tar xfvz xsncore-1.0.9-linux64.tar.gz
-cp xsncore-1.0.9/bin/xsnd ~/.xsncore/
-cp xsncore-1.0.9/bin/xsn-cli ~/.xsncore/
+tar xfvz xsn-1.0.11-x86_64-linux-gnu-updated.tar.gz
+cp xsn-1.0.11/bin/xsnd ~/.xsncore/
+cp xsn-1.0.11/bin/xsn-cli ~/.xsncore/
 chmod 777 ~/.xsncore/xsn*
 ```
 
 Clean up unneeded files:
 ```
-rm xsncore-1.0.9-linux64.tar.gz
-rm -r xsncore-1.0.9/
+rm -rf xsn-1.0.11*
 ```
 
 ### 5. Create/Modify the XSN Core configuration file using the following command. 
