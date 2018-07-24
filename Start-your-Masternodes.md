@@ -6,7 +6,7 @@ If your Masternode server is not running, start your remote daemon from your VPS
 
 Confirm that remote server is on the correct block by issuing
 ```
-~/.xsncore/xsn-cli getinfo
+~/.xsncore/xsn-cli getwalletinfo
 ```
 and comparing with the official explorer at https://xsnexplorer.io/ .
 
